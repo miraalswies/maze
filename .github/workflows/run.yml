@@ -11,6 +11,11 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Get the robot and floor models
+        run: |
+          git clone -q --depth 1 --branch R2025a --filter=blob:none --sparse https://github.com/cyberbotics/webots.git assets
+          git -C assets sparse-checkout set projects/robots/gctronic/e-puck projects/objects/floors projects/appearances projects/default/worlds/textures
+          grep -rlE 'webots://|cyberbotics/webots/R2025a/' assets/projects --include=*.proto | xargs sed -i -E 's#(webots://|https://raw.githubusercontent.com/cyberbotics/webots/R2025a/)#/work/assets/#g'
       - name: Prepare one copy of the project per hand
         run: |
           mkdir -p results
@@ -19,6 +24,10 @@ jobs:
             mkdir -p $d && cp -r worlds controllers $d/ && mkdir -p $d/controllers/recorder
             sed -i "s/^HAND = \"left\"/HAND = \"$hand\"/" $d/controllers/maze_solver/maze_solver.py
             sed -i 's/^E-puck {/DEF EPUCK E-puck {/' $d/worlds/maze.wbt
+            sed -i -e '/EXTERNPROTO.*TexturedBackground/d' -e 's#https://raw.githubusercontent.com/cyberbotics/webots/R2025a/#/work/assets/#' \
+              -e '/^TexturedBackground {/,/^}/d' -e '/^TexturedBackgroundLight {/,/^}/d' $d/worlds/maze.wbt
+            echo 'Background { skyColor [ 0.7 0.8 0.9 ] } DirectionalLight { ambientIntensity 1 direction 0.3 0.2 -1 intensity 2 }' >> $d/worlds/maze.wbt
+            cp $d/worlds/maze.wbt $d/worlds/numbers.wbt
             echo 'Robot { name "recorder" controller "recorder" supervisor TRUE }' >> $d/worlds/maze.wbt
             cat > $d/controllers/recorder/recorder.py <<'PY'
           import math, os
@@ -50,17 +59,29 @@ jobs:
           s.step(64)
           PY
           done
-      - name: Run Webots twice
+      - name: Run Webots
         run: |
-          for hand in left right; do
-            docker run --rm -v "$PWD:/work" -e HAND_NAME=$hand -e USER=root \
+          run() { # name, world, extra option, text that means finished, seconds to wait
+            docker run -d --name w -v "$PWD:/work" -e HAND_NAME=${1%%_*} -e USER=root \
               -e QTWEBENGINE_DISABLE_SANDBOX=1 -e LIBGL_ALWAYS_SOFTWARE=true -e PYTHONUNBUFFERED=1 \
               cyberbotics/webots:R2025a-ubuntu22.04 bash -c \
-              "timeout 1100 xvfb-run -a -s '-screen 0 1280x900x24' webots --stdout --stderr --batch --mode=realtime /work/run/$hand/worlds/maze.wbt" \
-              2>&1 | tee results/$hand.log || true
+              "python3 --version; xvfb-run -a -s '-screen 0 1280x900x24' webots --stdout --stderr --batch $3 /work/$2; echo webots ended"
+            for i in $(seq $5); do
+              sleep 1
+              docker logs w > results/$1.log 2>&1
+              grep -q "$4" results/$1.log && break
+              [ "$(docker inspect -f '{{.State.Running}}' w)" = true ] || break
+            done
+            echo "== $1 after $i s"; tail -n 25 results/$1.log; docker rm -f w > /dev/null
+          }
+          for hand in left right; do
+            run ${hand}_numbers run/$hand/worlds/numbers.wbt "--mode=fast --no-rendering" "Result:" 400
+          done
+          for hand in left right; do
+            run ${hand}_video run/$hand/worlds/maze.wbt "--mode=realtime" "Movie failed:" 500
           done
           sudo chown -R "$USER" results
-          { echo '# Results from Webots R2025a'; echo '```'; grep -h -E 'Result:|Final position|Movie failed' results/*.log || echo 'No result'; echo '```'; } | tee results/README.md >> "$GITHUB_STEP_SUMMARY"
+          { echo '# Results from Webots R2025a'; echo '```'; grep -E 'Result:|Final position|Movie failed' results/*.log || echo 'No result'; echo '```'; } | tee results/README.md >> "$GITHUB_STEP_SUMMARY"
           ls -la results
       - name: Save results in the repository
         run: |
