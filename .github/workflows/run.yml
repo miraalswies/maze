@@ -62,17 +62,17 @@ jobs:
       - name: Run Webots
         run: |
           run() { # name, world, extra option, text that means finished, seconds to wait
-            docker run -d --name w -v "$PWD:/work" -e HAND_NAME=${1%%_*} -e USER=root \
+            docker run -d --name sim -v "$PWD:/work" -e HAND_NAME=${1%%_*} -e USER=root \
               -e QTWEBENGINE_DISABLE_SANDBOX=1 -e LIBGL_ALWAYS_SOFTWARE=true -e PYTHONUNBUFFERED=1 \
               cyberbotics/webots:R2025a-ubuntu22.04 bash -c \
               "python3 --version; xvfb-run -a -s '-screen 0 1280x900x24' webots --stdout --stderr --batch $3 /work/$2; echo webots ended"
             for i in $(seq $5); do
               sleep 1
-              docker logs w > results/$1.log 2>&1
+              docker logs sim > results/$1.log 2>&1
               grep -q "$4" results/$1.log && break
-              [ "$(docker inspect -f '{{.State.Running}}' w)" = true ] || break
+              [ "$(docker inspect -f '{{.State.Running}}' sim)" = true ] || break
             done
-            echo "== $1 after $i s"; tail -n 25 results/$1.log; docker rm -f w > /dev/null
+            echo "== $1 after $i s"; tail -n 25 results/$1.log; docker rm -f sim > /dev/null
           }
           for hand in left right; do
             run ${hand}_numbers run/$hand/worlds/numbers.wbt "--mode=fast --no-rendering" "Result:" 400
