@@ -1,0 +1,152 @@
+Python 3.10.12
+WARNING: It is not recommended to run Webots as root.
+ERROR: Skipped PROTO 'SolidBox' as it is not available at: /work/assets/projects/objects/solids/protos/SolidBox.proto.
+ERROR: Skipped PROTO 'SolidPipe' as it is not available at: /work/assets/projects/objects/solids/protos/SolidPipe.proto.
+WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':45:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':52:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':59:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':66:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':45:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':52:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':59:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':66:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/robots/gctronic/e-puck/protos/E-puck.proto':1018:20: error: Skipped unknown 'SolidPipe' node or PROTO.
+ERROR: '/work/assets/projects/robots/gctronic/e-puck/protos/E-puck.proto':1018:20: error: Skipped unknown 'SolidPipe' node or PROTO.
+WARNING: Cannot initialize the sound engine: Cannot initialize OpenAL default device 'OpenAL Soft'
+WARNING: DEF EPUCK E-puck: The remote control library has not been found.
+WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+WARNING: WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+INFO: maze_solver: Starting controller: python3 -u maze_solver.py
+INFO: recorder: Starting controller: python3 -u recorder.py
+[   0.0s] FOLLOW_WALL
+[   5.8s] TURN_AWAY
+[   6.6s] FOLLOW_WALL
+[  10.8s] TURN_AWAY
+[  11.6s] FOLLOW_WALL
+[  12.7s] TURN_TO_WALL
+[  15.0s] FOLLOW_WALL
+[  15.1s] TURN_TO_WALL
+[  15.1s] FOLLOW_WALL
+[  15.1s] TURN_TO_WALL
+[  15.2s] FOLLOW_WALL
+[  15.3s] TURN_TO_WALL
+[  15.3s] FOLLOW_WALL
+[  15.3s] TURN_TO_WALL
+[  15.3s] FOLLOW_WALL
+[  23.3s] TURN_TO_WALL
+[  26.1s] FOLLOW_WALL
+[  26.2s] TURN_TO_WALL
+[  26.2s] FOLLOW_WALL
+[  26.2s] TURN_TO_WALL
+[  26.3s] FOLLOW_WALL
+[  26.3s] TURN_TO_WALL
+[  26.3s] FOLLOW_WALL
+[  26.3s] TURN_TO_WALL
+[  26.4s] FOLLOW_WALL
+[  26.4s] TURN_TO_WALL
+[  26.4s] FOLLOW_WALL
+[  26.4s] TURN_TO_WALL
+[  26.4s] FOLLOW_WALL
+[  26.5s] TURN_TO_WALL
+[  26.6s] FOLLOW_WALL
+[  26.6s] TURN_TO_WALL
+[  26.6s] FOLLOW_WALL
+[  26.6s] TURN_TO_WALL
+[  26.6s] FOLLOW_WALL
+[  26.7s] TURN_TO_WALL
+[  26.7s] FOLLOW_WALL
+[  26.7s] TURN_TO_WALL
+[  26.8s] FOLLOW_WALL
+[  26.8s] TURN_TO_WALL
+[  27.9s] TURN_AWAY
+[  28.3s] FOLLOW_WALL
+[  28.8s] TURN_AWAY
+[  29.6s] FOLLOW_WALL
+[  30.0s] TURN_AWAY
+[  30.8s] FOLLOW_WALL
+[  35.1s] TURN_AWAY
+[  35.9s] FOLLOW_WALL
+[  38.1s] TURN_AWAY
+[  39.0s] FOLLOW_WALL
+[  39.3s] TURN_AWAY
+[  40.2s] FOLLOW_WALL
+[  41.4s] TURN_TO_WALL
+[  43.8s] FOLLOW_WALL
+[  43.8s] TURN_TO_WALL
+[  43.8s] FOLLOW_WALL
+[  43.9s] TURN_TO_WALL
+[  43.9s] FOLLOW_WALL
+[  44.1s] TURN_TO_WALL
+[  44.1s] FOLLOW_WALL
+[  44.2s] TURN_TO_WALL
+[  44.2s] FOLLOW_WALL
+[  44.3s] TURN_TO_WALL
+[  44.3s] FOLLOW_WALL
+[  44.4s] TURN_TO_WALL
+[  44.4s] FOLLOW_WALL
+[  44.7s] TURN_TO_WALL
+[  44.8s] FOLLOW_WALL
+[  44.9s] TURN_TO_WALL
+[  44.9s] FOLLOW_WALL
+[  45.2s] TURN_TO_WALL
+[  45.2s] FOLLOW_WALL
+[  45.2s] TURN_TO_WALL
+[  45.8s] TURN_AWAY
+[  46.1s] FOLLOW_WALL
+[  46.6s] TURN_AWAY
+[  47.4s] FOLLOW_WALL
+[  53.5s] TURN_AWAY
+[  54.3s] FOLLOW_WALL
+[  55.5s] TURN_TO_WALL
+[  57.8s] FOLLOW_WALL
+[  57.8s] TURN_TO_WALL
+[  57.8s] FOLLOW_WALL
+[  57.9s] TURN_TO_WALL
+[  57.9s] FOLLOW_WALL
+[  59.0s] TURN_TO_WALL
+[  59.1s] FOLLOW_WALL
+[  59.3s] TURN_TO_WALL
+[  59.3s] FOLLOW_WALL
+[  59.8s] EXIT
+Result: EXIT | hand: left | time: 59.8 s | distance: 3.94 m | turns away: 11
+INFO: 'maze_solver' controller exited successfully.
+INFO: Creating video...
+Recording at 25 FPS, 8100000 bit/s.
+Video encoding stage 1... (please wait)
+Final position: [0.354, 0.366, -0.0]
+Video encoding stage 2... (please wait)
+[1;36m[libx264 @ 0x5555fa902b00] [0m[0;33mError: 2pass curve failed to converge
+[0m[1;36m[libx264 @ 0x5555fa902b00] [0m[0;33mtarget: 8100.00 kbit/s, expected: 2324.50 kbit/s, avg QP: 0.0337
+[0m[1;36m[libx264 @ 0x5555fa902b00] [0m[0;33mtry reducing target bitrate
+[0mINFO: Video creation finished.
+INFO: recorder: Terminating.
+Movie failed: False
+webots ended

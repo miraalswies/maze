@@ -1,0 +1,157 @@
+Python 3.10.12
+WARNING: It is not recommended to run Webots as root.
+ERROR: Skipped PROTO 'SolidBox' as it is not available at: /work/assets/projects/objects/solids/protos/SolidBox.proto.
+ERROR: Skipped PROTO 'SolidPipe' as it is not available at: /work/assets/projects/objects/solids/protos/SolidPipe.proto.
+WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':45:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':52:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':59:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':66:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':45:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':52:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':59:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/objects/floors/protos/RectangleArena.proto':66:7: error: Skipped unknown 'SolidBox' node or PROTO.
+ERROR: '/work/assets/projects/robots/gctronic/e-puck/protos/E-puck.proto':1018:20: error: Skipped unknown 'SolidPipe' node or PROTO.
+ERROR: '/work/assets/projects/robots/gctronic/e-puck/protos/E-puck.proto':1018:20: error: Skipped unknown 'SolidPipe' node or PROTO.
+WARNING: Cannot initialize the sound engine: Cannot initialize OpenAL default device 'OpenAL Soft'
+WARNING: DEF EPUCK E-puck: The remote control library has not been found.
+WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+WARNING: WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+INFO: maze_solver: Starting controller: python3 -u maze_solver.py
+[   0.0s] FOLLOW_WALL
+[   8.0s] TURN_TO_WALL
+[   8.3s] FOLLOW_WALL
+[   8.4s] TURN_TO_WALL
+[   8.4s] FOLLOW_WALL
+[   8.4s] TURN_TO_WALL
+[   8.4s] FOLLOW_WALL
+[  10.5s] TURN_AWAY
+[  11.7s] FOLLOW_WALL
+[  14.0s] TURN_AWAY
+[  14.8s] FOLLOW_WALL
+[  19.8s] TURN_TO_WALL
+[  21.9s] FOLLOW_WALL
+[  21.9s] TURN_TO_WALL
+[  22.0s] FOLLOW_WALL
+[  22.0s] TURN_TO_WALL
+[  22.1s] FOLLOW_WALL
+[  22.1s] TURN_TO_WALL
+[  22.2s] FOLLOW_WALL
+[  22.5s] TURN_TO_WALL
+[  22.5s] FOLLOW_WALL
+[  23.3s] TURN_TO_WALL
+[  23.4s] FOLLOW_WALL
+[  24.2s] TURN_AWAY
+[  25.2s] FOLLOW_WALL
+[  26.4s] TURN_TO_WALL
+[  28.8s] FOLLOW_WALL
+[  28.8s] TURN_TO_WALL
+[  28.8s] FOLLOW_WALL
+[  28.8s] TURN_TO_WALL
+[  28.8s] FOLLOW_WALL
+[  28.9s] TURN_TO_WALL
+[  28.9s] FOLLOW_WALL
+[  28.9s] TURN_TO_WALL
+[  28.9s] FOLLOW_WALL
+[  31.2s] TURN_AWAY
+[  32.1s] FOLLOW_WALL
+[  36.4s] TURN_AWAY
+[  37.2s] FOLLOW_WALL
+[  38.3s] TURN_TO_WALL
+[  40.6s] FOLLOW_WALL
+[  40.6s] TURN_TO_WALL
+[  40.7s] FOLLOW_WALL
+[  40.7s] TURN_TO_WALL
+[  40.7s] FOLLOW_WALL
+[  40.8s] TURN_TO_WALL
+[  40.8s] FOLLOW_WALL
+[  40.9s] TURN_TO_WALL
+[  40.9s] FOLLOW_WALL
+[  40.9s] TURN_TO_WALL
+[  41.0s] FOLLOW_WALL
+[  41.1s] TURN_TO_WALL
+[  41.1s] FOLLOW_WALL
+[  41.9s] TURN_TO_WALL
+[  41.9s] FOLLOW_WALL
+[  47.7s] TURN_TO_WALL
+[  49.8s] FOLLOW_WALL
+[  49.9s] TURN_TO_WALL
+[  49.9s] FOLLOW_WALL
+[  50.0s] TURN_TO_WALL
+[  50.0s] FOLLOW_WALL
+[  50.1s] TURN_TO_WALL
+[  50.1s] FOLLOW_WALL
+[  50.1s] TURN_TO_WALL
+[  50.1s] FOLLOW_WALL
+[  50.4s] TURN_TO_WALL
+[  50.4s] FOLLOW_WALL
+[  54.0s] TURN_AWAY
+[  55.2s] FOLLOW_WALL
+[  55.4s] TURN_AWAY
+[  56.3s] FOLLOW_WALL
+[  61.7s] TURN_AWAY
+[  62.8s] FOLLOW_WALL
+[  63.2s] TURN_AWAY
+[  64.1s] FOLLOW_WALL
+[  68.4s] TURN_AWAY
+[  69.2s] FOLLOW_WALL
+[  77.1s] TURN_AWAY
+[  77.9s] FOLLOW_WALL
+[  82.0s] TURN_AWAY
+[  82.8s] FOLLOW_WALL
+[  83.2s] TURN_AWAY
+[  84.0s] FOLLOW_WALL
+[  85.3s] TURN_TO_WALL
+[  87.5s] FOLLOW_WALL
+[  87.6s] TURN_TO_WALL
+[  87.7s] FOLLOW_WALL
+[  88.2s] TURN_TO_WALL
+[  88.2s] FOLLOW_WALL
+[  90.7s] TURN_TO_WALL
+[  91.3s] FOLLOW_WALL
+[  91.3s] TURN_TO_WALL
+[  91.3s] FOLLOW_WALL
+[  91.3s] TURN_TO_WALL
+[  91.4s] FOLLOW_WALL
+[  91.4s] TURN_TO_WALL
+[  91.4s] FOLLOW_WALL
+[  91.5s] TURN_TO_WALL
+[  91.5s] FOLLOW_WALL
+[  91.6s] TURN_TO_WALL
+[  91.6s] FOLLOW_WALL
+[  92.0s] TURN_TO_WALL
+[  92.0s] FOLLOW_WALL
+[  92.2s] TURN_TO_WALL
+[  92.2s] FOLLOW_WALL
+[  93.4s] TURN_AWAY
+[  94.5s] FOLLOW_WALL
+[  98.5s] EXIT
+Result: EXIT | hand: right | time: 98.5 s | distance: 6.63 m | turns away: 14
+INFO: 'maze_solver' controller exited successfully.
