@@ -1,0 +1,49 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  info [
+    "E-puck maze solver: wall following, exit marked by a red wall"
+  ]
+  title "Maze Solver"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0 1 0 1.5708
+  position 0 0 1.9
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 1.2 1.2
+}
+E-puck {
+  translation -0.3750 -0.3750 0
+  rotation 0 0 1 1.5708
+  controller "maze_solver"
+}
+Solid { translation 0.0 -0.45 0.03 children [ Shape { appearance DEF WHITE Appearance { material Material { diffuseColor 1 1 1 } } geometry DEF B0 Box { size 0.91 0.01 0.06 } } ] name "wall 0" boundingObject USE B0 }
+Solid { translation 0.075 -0.3 0.03 children [ Shape { appearance USE WHITE geometry DEF B1 Box { size 0.46 0.01 0.06 } } ] name "wall 1" boundingObject USE B1 }
+Solid { translation 0.0 -0.15 0.03 children [ Shape { appearance USE WHITE geometry DEF B2 Box { size 0.31 0.01 0.06 } } ] name "wall 2" boundingObject USE B2 }
+Solid { translation -0.225 0.0 0.03 children [ Shape { appearance USE WHITE geometry DEF B3 Box { size 0.16 0.01 0.06 } } ] name "wall 3" boundingObject USE B3 }
+Solid { translation 0.375 0.0 0.03 children [ Shape { appearance USE WHITE geometry DEF B4 Box { size 0.16 0.01 0.06 } } ] name "wall 4" boundingObject USE B4 }
+Solid { translation -0.225 0.15 0.03 children [ Shape { appearance USE WHITE geometry DEF B5 Box { size 0.46 0.01 0.06 } } ] name "wall 5" boundingObject USE B5 }
+Solid { translation 0.225 0.15 0.03 children [ Shape { appearance USE WHITE geometry DEF B6 Box { size 0.16 0.01 0.06 } } ] name "wall 6" boundingObject USE B6 }
+Solid { translation -0.075 0.3 0.03 children [ Shape { appearance USE WHITE geometry DEF B7 Box { size 0.16 0.01 0.06 } } ] name "wall 7" boundingObject USE B7 }
+Solid { translation 0.0 0.45 0.03 children [ Shape { appearance USE WHITE geometry DEF B8 Box { size 0.91 0.01 0.06 } } ] name "wall 8" boundingObject USE B8 }
+Solid { translation -0.45 0.0 0.03 children [ Shape { appearance USE WHITE geometry DEF B9 Box { size 0.01 0.91 0.06 } } ] name "wall 9" boundingObject USE B9 }
+Solid { translation -0.3 -0.225 0.03 children [ Shape { appearance USE WHITE geometry DEF B10 Box { size 0.01 0.46 0.06 } } ] name "wall 10" boundingObject USE B10 }
+Solid { translation -0.3 0.375 0.03 children [ Shape { appearance USE WHITE geometry DEF B11 Box { size 0.01 0.16 0.06 } } ] name "wall 11" boundingObject USE B11 }
+Solid { translation -0.15 -0.075 0.03 children [ Shape { appearance USE WHITE geometry DEF B12 Box { size 0.01 0.16 0.06 } } ] name "wall 12" boundingObject USE B12 }
+Solid { translation 0.0 0.15 0.03 children [ Shape { appearance USE WHITE geometry DEF B13 Box { size 0.01 0.31 0.06 } } ] name "wall 13" boundingObject USE B13 }
+Solid { translation 0.15 0.0 0.03 children [ Shape { appearance USE WHITE geometry DEF B14 Box { size 0.01 0.61 0.06 } } ] name "wall 14" boundingObject USE B14 }
+Solid { translation 0.3 -0.075 0.03 children [ Shape { appearance USE WHITE geometry DEF B15 Box { size 0.01 0.16 0.06 } } ] name "wall 15" boundingObject USE B15 }
+Solid { translation 0.3 0.375 0.03 children [ Shape { appearance USE WHITE geometry DEF B16 Box { size 0.01 0.16 0.06 } } ] name "wall 16" boundingObject USE B16 }
+Solid { translation 0.45 0.0 0.03 children [ Shape { appearance USE WHITE geometry DEF B17 Box { size 0.01 0.91 0.06 } } ] name "wall 17" boundingObject USE B17 }
+Solid { translation 0.375 0.444 0.03 children [ Shape { appearance Appearance { material Material { diffuseColor 1 0.05 0.05 } } geometry DEF B18 Box { size 0.14 0.002 0.06 } } ] name "exit wall" boundingObject USE B18 }
